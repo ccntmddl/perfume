@@ -1,0 +1,47 @@
+@media(max-width:600px) {
+    body {
+         /* background-color: rgb(136, 197, 172); */
+    }
+    section {
+        flex-direction: column;
+        height: 611px;
+    }
+    article:first-child {
+        width: 343px;
+        min-height: 240px;
+        background-image: url(./images/image-product-mobile.jpg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        
+    }
+
+    article:first-child img {
+        display: none;
+    }
+article:last-child {
+    padding: 24px;
+    max-width: 343px;
+
+    h2 {
+        margin-bottom: 12px;
+    }
+
+    h3 {
+        margin-bottom: 16px;
+    }
+
+    p {
+        margin-bottom: 24px;
+    }
+
+    div {
+        margin-bottom: 20px;
+    }
+    button {
+        /* width:100% ; */
+        width: 100%;
+    }
+}
+
+}

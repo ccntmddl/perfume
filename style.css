@@ -1,0 +1,205 @@
+/* СТИЛІ СКИДАННЯ ДЛЯ КОЖНОГО ПРОЕКТУ */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+hr,
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 400;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding-left: 0;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.5s ease-in-out;
+}
+
+ins {
+    text-decoration: none;
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+/* ЗАВЕРШЕННЯ СТИЛІВ СКИДАННЯ ДЛЯ КОЖНОГО ПРОЕКТУ */
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.montserrat-500 {
+    font-weight: 500;
+}
+
+.montserrat-700 {
+    font-weight: 700;
+}
+
+.fraunces {
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "SOFT" 0,
+        "WONK" 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(255, 245, 234);
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    max-width: 600px;
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+
+}
+
+article img {
+    height: 450px;
+    max-width: 300px;
+}
+
+article:last-child {
+    /* height: 450px; */
+    max-width: 300px;
+    padding: 32px;
+
+
+    h2 {
+        font-size: 12px;
+        line-height: 15px;
+        letter-spacing: 5px;
+        color: #6C7289;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+    }
+
+    h3 {
+        font-size: 32px;
+        line-height: 32px;
+        color: #1C232B;
+        margin-bottom: 24px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 23px;
+        color: #6C7289;
+        margin-bottom: 29px;
+    }
+
+    div {
+        margin-bottom: 30px; 
+        display: flex;
+        align-items: center;
+        /* gap: 19px; */
+        column-gap: 19px;
+    }
+
+    div .now {
+        font-size: 32px;
+        line-height: 32px;
+        color: #3D8168;
+
+    }
+
+    div .old {
+        font-size: 13px;
+        line-height: 23px;
+        /* text-decoration-line: line-through; */
+        color: #6C7289;
+        /* background-color: lightskyblue; */
+    }
+
+
+    a {
+        /* background-image: url(./images/icon-cart.svg);
+        background-repeat: no-repeat;
+        background-position: 63px center;
+        padding-left: 89px; */
+        /* 
+        display: flex;
+        justify-content: center;
+        align-items: center; */
+        width: 236px;
+        height: 48px;
+
+        background-color: #3D8168;
+        border-radius: 8px;
+
+        color: #ffffff;
+        font-size: 14px;
+        line-height: 17px;
+        /* margin-bottom: 20px; */
+    }
+
+    button {
+        width: 236px;
+        height: 48px;
+
+        background-color: #3D8168;
+        border-radius: 8px;
+
+        color: #ffffff;
+        font-size: 14px;
+        line-height: 17px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        column-gap: 12px;
+transition: all 0.5s ease-out;
+    }
+
+    button:hover {
+        background-color: #1a4032;
+
+    }
+
+    button img {
+        width: 14px;
+        height: 16px;
+
+    }
+
+
+}
